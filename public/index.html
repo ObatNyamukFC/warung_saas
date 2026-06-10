@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RintisAI - Solopreneur OS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="bg-[#151b2c] border-b border-[#222d44] px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div>
+      <h1 class="text-xl font-extrabold bg-gradient-to-r from-white to-indigo-400 bg-clip-text text-transparent">RintisAI OS</h1>
+      <p class="text-xs text-slate-400 mt-1">Standard SaaS MVP modular untuk warung, restoran kecil, dan katering Indonesia.</p>
+    </div>
+    <div class="flex items-center gap-3 text-xs">
+      <span class="bg-amber-400/10 text-amber-400 px-3 py-1.5 rounded font-bold" id="license-badge">TRIAL MODE</span>
+      <span class="bg-emerald-400/10 text-emerald-400 px-3 py-1.5 rounded font-bold" id="api-health">SERVER CHECK...</span>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto p-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+    <section class="lg:col-span-2 space-y-6">
+      <div class="panel space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold">Kalkulasi Margin & HPP</h2>
+            <p class="text-xs text-slate-400 mt-1">Frontend memanggil <code>/api/ai/recipe-costing</code>, lalu backend meneruskan prompt ke Gemini.</p>
+          </div>
+          <span class="tag">AI Service</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <input id="prod-name" type="text" value="Nasi Ayam Sambal Matah" placeholder="Nama menu" class="input">
+          <input id="prod-price" type="number" value="25000" placeholder="Harga jual per porsi" class="input">
+          <input id="prod-target" type="number" value="50" placeholder="Target porsi" class="input">
+        </div>
+        <textarea id="prod-receipt" placeholder="Rincian belanja bahan baku..." class="input h-28">Ayam 3 kg Rp 110.000, beras Rp 68.000, cabai Rp 32.000, minyak Rp 22.000, kemasan Rp 18.000.</textarea>
+        <button id="btn-recipe" class="btn-primary">Analisis HPP dengan AI</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="panel space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-bold">Business Advisor</h2>
+              <p class="text-xs text-slate-400 mt-1">Ubah curhatan operasional menjadi rekomendasi taktis.</p>
+            </div>
+            <span class="tag">Advisor</span>
+          </div>
+          <textarea id="daily-story" class="input h-32" placeholder="Ceritakan masalah operasional hari ini...">Hari ini ramai, tapi kas tidak terasa naik. Karyawan salah hitung dua pesanan dan stok telur habis sebelum makan siang.</textarea>
+          <button id="btn-advice" class="btn-secondary">Buat Saran Bisnis</button>
+        </div>
+
+        <div class="panel space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-bold">SOP Generator</h2>
+              <p class="text-xs text-slate-400 mt-1">Buat SOP kru dapur/kasir dari deskripsi singkat.</p>
+            </div>
+            <span class="tag">HRD</span>
+          </div>
+          <textarea id="sop-desc" class="input h-32" placeholder="Deskripsikan SOP yang dibutuhkan...">Buat SOP buka toko pagi: cek stok, siapkan bahan, absensi kru, dan standar kebersihan dapur.</textarea>
+          <button id="btn-sop" class="btn-secondary">Generate SOP</button>
+        </div>
+      </div>
+
+      <div class="panel space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold">Simulator Webhook Midtrans</h2>
+            <p class="text-xs text-slate-400 mt-1">POST ke <code>/api/webhooks/midtrans-callback</code> untuk mengaktifkan lisensi PRO.</p>
+          </div>
+          <span class="tag">Webhook</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <input id="order-id" class="input" value="RINTIS-PRO-1001" placeholder="Order ID">
+          <select id="transaction-status" class="input">
+            <option value="settlement">settlement</option>
+            <option value="capture">capture</option>
+            <option value="pending">pending</option>
+            <option value="expire">expire</option>
+          </select>
+          <input id="gross-amount" class="input" value="150000.00" placeholder="Gross amount">
+        </div>
+        <button id="btn-webhook" class="btn-primary">Kirim Webhook Mock</button>
+      </div>
+    </section>
+
+    <aside class="space-y-6">
+      <div class="panel h-[520px] flex flex-col">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 class="text-sm font-bold uppercase tracking-wider text-slate-300">Terminal Output AI</h2>
+            <p class="text-xs text-slate-500 mt-1">Respons backend muncul di sini.</p>
+          </div>
+          <button id="btn-clear" class="btn-ghost">Clear</button>
+        </div>
+        <pre id="terminal-screen" class="terminal flex-1">// Menunggu perintah analisis...</pre>
+      </div>
+
+      <div class="panel space-y-3">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-slate-300">Modul Aktif</h2>
+        <div class="module-row"><span>Frontend</span><strong>public/</strong></div>
+        <div class="module-row"><span>Routes</span><strong>/api/ai</strong></div>
+        <div class="module-row"><span>Webhooks</span><strong>/api/webhooks</strong></div>
+        <div class="module-row"><span>Services</span><strong>Gemini + Midtrans</strong></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
