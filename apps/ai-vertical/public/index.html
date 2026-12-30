@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>RintisAI - Merchant OS untuk Bisnis Kuliner Indonesia</title>
+  <meta name="title" content="RintisAI - Merchant OS untuk Bisnis Kuliner Indonesia">
+  <meta name="description"
+    content="Sistem operasional modular dengan AI untuk warung, restoran kecil, dan katering. Analisis HPP, konsultasi bisnis, dan generate SOP otomatis.">
+  <meta name="keywords" content="warung makan, restoran, katering, HPP, margin, SOP, bisnis kuliner, AI, Indonesia">
+  <meta name="author" content="RintisAI">
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#151b2c">
+  <meta name="msapplication-TileColor" content="#151b2c">
+  <meta name="msapplication-navbutton-color" content="#151b2c">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- PWA Meta Tags -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="RintisAI">
+  <meta name="application-name" content="RintisAI">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rintisai.com/">
+  <meta property="og:title" content="RintisAI - Merchant OS untuk Bisnis Kuliner Indonesia">
+  <meta property="og:description"
+    content="Sistem operasional modular dengan AI untuk warung, restoran kecil, dan katering Indonesia.">
+  <meta property="og:image" content="/icons/icon-512x512.png">
+  <meta property="og:locale" content="id_ID">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://rintisai.com/">
+  <meta property="twitter:title" content="RintisAI - Merchant OS untuk Bisnis Kuliner Indonesia">
+  <meta property="twitter:description"
+    content="Sistem operasional modular dengan AI untuk warung, restoran kecil, dan katering Indonesia.">
+  <meta property="twitter:image" content="/icons/icon-512x512.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-72x72.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/icons/icon-72x72.png">
+  <link rel="shortcut icon" href="/icons/icon-72x72.png">
+
+  <!-- Apple Touch Icons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-192x192.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/icons/icon-128x128.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/icons/icon-128x128.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/icons/icon-96x96.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/icons/icon-72x72.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- Stylesheets -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/service-worker.js')
+          .then(registration => {
+            console.log('✅ Service Worker registered:', registration.scope);
+
+            // Check for updates
+            registration.addEventListener('updatefound', () => {
+              const newWorker = registration.installing;
+              newWorker.addEventListener('statechange', () => {
+                if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                  // New service worker available
+                  if (confirm('Update tersedia! Reload untuk mendapatkan versi terbaru?')) {
+                    newWorker.postMessage({ type: 'SKIP_WAITING' });
+                    window.location.reload();
+                  }
+                }
+              });
+            });
+          })
+          .catch(error => {
+            console.error('❌ Service Worker registration failed:', error);
+          });
+      });
+
+      // Handle service worker updates
+      let refreshing = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!refreshing) {
+          refreshing = true;
+          window.location.reload();
+        }
+      });
+    }
+
+    // PWA Install Prompt
+    let deferredPrompt;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+
+      // Show install button or banner
+      console.log('💡 PWA dapat di-install!');
+
+      // Optional: Show custom install UI
+      const installBanner = document.createElement('div');
+      installBanner.id = 'install-banner';
+      installBanner.innerHTML = `
+        <div style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 15px 25px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); z-index: 9999; display: flex; align-items: center; gap: 15px; max-width: 90%; animation: slideUp 0.3s ease;">
+          <span style="font-weight: 600;">📱 Install RintisAI sebagai aplikasi</span>
+          <button onclick="installPWA()" style="background: white; color: #667eea; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer;">Install</button>
+          <button onclick="dismissInstall()" style="background: transparent; color: white; border: 1px solid white; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer;">Nanti</button>
+        </div>
+      `;
+      document.body.appendChild(installBanner);
+    });
+
+    function installPWA() {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        deferredPrompt.userChoice.then((choiceResult) => {
+          if (choiceResult.outcome === 'accepted') {
+            console.log('✅ PWA installed');
+          }
+          deferredPrompt = null;
+          dismissInstall();
+        });
+      }
+    }
+
+    function dismissInstall() {
+      const banner = document.getElementById('install-banner');
+      if (banner) banner.remove();
+    }
+
+    // Track if app is installed
+    window.addEventListener('appinstalled', () => {
+      console.log('✅ RintisAI berhasil di-install!');
+      deferredPrompt = null;
+    });
+  </script>
+
+  <style>
+    @keyframes slideUp {
+      from {
+        transform: translateX(-50%) translateY(100px);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateX(-50%) translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col bg-[#0a0e1a]">
+  <!-- Chatbot Header with Mode Selector -->
+  <header
+    class="bg-[#151b2c] border-b border-[#222d44] px-4 py-3 flex items-center justify-between gap-4 sticky top-0 z-50">
+    <div class="flex items-center gap-3 flex-1">
+      <div class="flex items-center gap-2">
+        <div
+          class="w-8 h-8 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center">
+          <span class="text-white font-bold text-sm">R</span>
+        </div>
+        <h1 class="text-lg font-bold bg-gradient-to-r from-white to-indigo-400 bg-clip-text text-transparent">
+          RintisAI
+        </h1>
+      </div>
+
+      <!-- Mode Selector Dropdown -->
+      <select id="mode-selector"
+        class="bg-[#1a2332] text-slate-300 text-sm px-3 py-1.5 rounded-lg border border-slate-700 focus:border-indigo-500 focus:outline-none cursor-pointer">
+        <option value="smart-strategy">🎯 Strategi Operasional</option>
+        <option value="recipe-costing">💰 Kalkulasi HPP & Resep</option>
+        <option value="vision-receipt">📸 Scan Struk Belanja</option>
+        <option value="voice-expense">🎤 Voice Note Belanja</option>
+        <option value="general-chat">💬 Chat Umum</option>
+      </select>
+    </div>
+
+    <div class="flex items-center gap-2 text-xs">
+      <span class="bg-amber-400/10 text-amber-400 px-2 py-1 rounded font-bold" id="license-badge">TRIAL</span>
+      <span class="bg-emerald-400/10 text-emerald-400 px-2 py-1 rounded font-bold" id="api-health">●</span>
+    </div>
+  </header>
+
+  <!-- Main Chat Container -->
+  <main class="flex-1 flex flex-col max-w-5xl w-full mx-auto p-4">
+    <!-- Chat Messages Area -->
+    <div id="chat-messages" class="flex-1 overflow-y-auto space-y-4 mb-4 px-2">
+      <!-- Welcome Message -->
+      <div class="flex gap-3 items-start">
+        <div
+          class="w-8 h-8 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center flex-shrink-0">
+          <span class="text-white font-bold text-xs">AI</span>
+        </div>
+        <div class="flex-1">
+          <div class="bg-[#1a2332] rounded-2xl rounded-tl-none p-4 border border-slate-700">
+            <p class="text-slate-300 text-sm">
+              👋 Halo! Saya RintisAI, asisten bisnis kuliner Anda.
+            </p>
+            <p class="text-slate-400 text-xs mt-2">
+              Pilih mode di atas, lalu ceritakan masalah operasional Anda atau upload foto struk belanja.
+            </p>
+          </div>
+          <span class="text-xs text-slate-500 mt-1 block">Baru saja</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden: Old Dashboard Sections (Keep for backward compatibility) -->
+    <section class="hidden lg:col-span-2 space-y-6" id="legacy-dashboard">
+      <div class="panel space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold">Kalkulasi Margin & HPP</h2>
+            <p class="text-xs text-slate-400 mt-1">Frontend memanggil <code>/api/ai/recipe-costing</code>, lalu backend
+              meneruskan prompt ke Gemini.</p>
+          </div>
+          <span class="tag">AI Service</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <input id="prod-name" type="text" value="Nasi Ayam Sambal Matah" placeholder="Nama menu" class="input">
+          <input id="prod-price" type="number" value="25000" placeholder="Harga jual per porsi" class="input">
+          <input id="prod-target" type="number" value="50" placeholder="Target porsi" class="input">
+        </div>
+        <textarea id="prod-receipt" placeholder="Rincian belanja bahan baku..."
+          class="input h-28">Ayam 3 kg Rp 110.000, beras Rp 68.000, cabai Rp 32.000, minyak Rp 22.000, kemasan Rp 18.000.</textarea>
+        <button id="btn-recipe" class="btn-primary">Analisis HPP dengan AI</button>
+
+        <!-- NEW: Upload Struk Belanja (Multi-Photo Queue) -->
+        <div class="panel space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-bold">📸 Scan Struk Belanja (Multi-Foto)</h2>
+              <p class="text-xs text-slate-400 mt-1">Upload hingga 5 foto struk sekaligus untuk proses paralel
+              </p>
+            </div>
+            <span class="tag">Vision AI</span>
+          </div>
+
+          <div class="space-y-3">
+            <!-- Queue Status Badge -->
+            <div class="flex items-center justify-between bg-slate-800/50 p-3 rounded-lg border border-slate-700">
+              <span class="text-xs text-slate-400">Foto dalam antrean:</span>
+              <span id="queue-count" class="text-sm font-bold text-indigo-400">0 / 5</span>
+            </div>
+
+            <!-- Upload Buttons -->
+            <div class="flex items-center gap-3">
+              <input type="file" id="receipt-image" accept="image/*" class="hidden">
+              <button id="btn-camera" class="btn-primary flex-1" style="display: none;">
+                📷 Ambil Foto Struk
+              </button>
+              <button id="btn-upload" class="btn-secondary flex-1">
+                📁 Upload dari Galeri
+              </button>
+            </div>
+
+            <!-- Warning Message -->
+            <div id="queue-warning"
+              class="hidden bg-amber-400/10 border border-amber-400/30 text-amber-400 p-3 rounded-lg text-xs">
+              ⚠️ Maksimal 5 foto sekali proses. Hapus foto yang tidak diperlukan untuk menambah foto baru.
+            </div>
+
+            <!-- Photo Queue Grid -->
+            <div id="photo-queue-grid" class="hidden grid grid-cols-2 md:grid-cols-3 gap-3">
+              <!-- Queue items will be inserted here dynamically -->
+            </div>
+
+            <!-- Process Button -->
+            <button id="btn-process-queue" class="btn-primary w-full hidden">
+              🔄 Proses Semua Struk (<span id="process-count">0</span> foto)
+            </button>
+
+            <!-- Clear Queue Button -->
+            <button id="btn-clear-queue" class="btn-ghost w-full hidden">
+              🗑️ Hapus Semua Foto
+            </button>
+
+            <!-- Aggregated Results -->
+            <div id="aggregated-results" class="hidden bg-slate-800/50 p-4 rounded-lg border border-slate-700">
+              <h3 class="text-sm font-bold text-slate-300 mb-2">Hasil Gabungan:</h3>
+              <div id="result-summary" class="text-xs text-slate-400 mb-3"></div>
+              <pre id="aggregated-json" class="text-xs text-slate-400 overflow-auto max-h-40"></pre>
+              <button id="btn-use-aggregated" class="btn-secondary w-full mt-3">
+                ✅ Gunakan Data Gabungan untuk HPP
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEW: Voice Note Input -->
+        <div class="panel space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-bold">🎤 Input Voice Note</h2>
+              <p class="text-xs text-slate-400 mt-1">Rekam atau ketik belanja kasual, AI akan format otomatis</p>
+            </div>
+            <span class="tag">Voice AI</span>
+          </div>
+
+          <textarea id="voice-text" class="input h-24" placeholder="Ketik atau paste transkrip voice note...
+Contoh: 'catat belanja hari ini ayam tiga kilo seratus sepuluh ribu cabai tiga puluh dua ribu'"></textarea>
+
+          <button id="btn-voice" class="btn-primary w-full">
+            🔄 Proses Voice Note
+          </button>
+        </div>
+
+        <!-- NEW: Asisten Strategi & Aturan (Consolidated: Business Advisor + SOP Generator) -->
+        <div class="panel space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-bold">🎯 Asisten Strategi & Aturan</h2>
+              <p class="text-xs text-slate-400 mt-1">Analisis 5 Whys + Sistem Pengunci Poka-Yoke (Fail-Safe Design)</p>
+            </div>
+            <span class="tag">Smart AI</span>
+          </div>
+
+          <div class="bg-indigo-500/10 border border-indigo-500/30 rounded-lg p-3 text-xs text-indigo-300">
+            <strong>💡 Mindset Poka-Yoke:</strong> Sistem dirancang agar karyawan <strong>GAK MUNGKIN</strong> berbuat
+            salah, bukan sekadar melarang.
+          </div>
+
+          <textarea id="operational-problem" class="input h-32"
+            placeholder="Ceritakan masalah operasional Anda...
+
+Contoh:
+- Hari ini ramai tapi kas tidak terasa naik
+- Karyawan sering salah hitung pesanan
+- Stok bahan habis sebelum waktunya
+- Kasir memanipulasi uang kembalian">Hari ini ramai, tapi kas tidak terasa naik. Karyawan salah hitung dua pesanan dan stok telur habis sebelum makan siang.</textarea>
+
+          <button id="btn-smart-strategy" class="btn-primary w-full">
+            🔍 Analisis & Buat Sistem Pengunci
+          </button>
+
+          <!-- Results Display -->
+          <div id="strategy-results" class="hidden space-y-4">
+            <!-- Root Cause Analysis -->
+            <div class="bg-slate-800/50 p-4 rounded-lg border border-slate-700">
+              <h3 class="text-sm font-bold text-amber-400 mb-2">📊 Analisis Akar Masalah (5 Whys)</h3>
+              <div id="root-cause-text" class="text-xs text-slate-300 whitespace-pre-wrap"></div>
+            </div>
+
+            <!-- Mindset Shift Solution -->
+            <div class="bg-slate-800/50 p-4 rounded-lg border border-emerald-700">
+              <h3 class="text-sm font-bold text-emerald-400 mb-2">💡 Solusi Sistem Fail-Safe</h3>
+              <div id="mindset-solution-text" class="text-xs text-slate-300 whitespace-pre-wrap"></div>
+            </div>
+
+            <!-- Actionable SOP -->
+            <div class="bg-slate-800/50 p-4 rounded-lg border border-indigo-700">
+              <h3 class="text-sm font-bold text-indigo-400 mb-2">📋 SOP Pengunci Perilaku</h3>
+              <div id="sop-title" class="text-sm font-bold text-white mb-2"></div>
+              <div id="sop-role-target" class="text-xs text-slate-400 mb-3"></div>
+              <div id="sop-steps" class="space-y-2"></div>
+              <div id="poka-yoke-mechanisms" class="mt-4 space-y-2"></div>
+            </div>
+
+            <button id="btn-copy-strategy" class="btn-secondary w-full">
+              📋 Copy Semua Hasil
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold">Simulator Webhook Midtrans</h2>
+            <p class="text-xs text-slate-400 mt-1">POST ke <code>/api/webhooks/midtrans-callback</code> untuk
+              mengaktifkan lisensi PRO.</p>
+          </div>
+          <span class="tag">Webhook</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+          <input id="customer-id" class="input" value="warung-bu-lina" placeholder="Customer ID">
+          <input id="order-id" class="input" value="RINTIS-PRO-1001" placeholder="Order ID">
+          <select id="transaction-status" class="input">
+            <option value="settlement">settlement</option>
+            <option value="capture">capture</option>
+            <option value="pending">pending</option>
+            <option value="expire">expire</option>
+          </select>
+          <input id="gross-amount" class="input" value="150000.00" placeholder="Gross amount">
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <button id="btn-webhook" class="btn-primary">Kirim Webhook Mock</button>
+          <button id="btn-license-audit" class="btn-secondary">Audit Expiry 90 Hari</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chat Input Area -->
+    <div class="sticky bottom-0 bg-[#0a0e1a] border-t border-slate-800 p-4">
+      <div class="flex items-end gap-3">
+        <button id="btn-toggle-media" class="flex-shrink-0 w-10 h-10 bg-[#1a2332] hover:bg-[#222d44] rounded-lg flex items-center justify-center border border-slate-700">
+          <span class="text-slate-400">📎</span>
+        </button>
+        
+        <div class="flex-1 relative">
+          <textarea id="chat-input" rows="1" placeholder="Ketik pesan Anda..." class="w-full bg-[#1a2332] text-slate-300 rounded-lg px-4 py-3 pr-12 border border-slate-700 focus:border-indigo-500 focus:outline-none resize-none max-h-32 text-sm"></textarea>
+          <button id="btn-send-message" class="absolute right-2 bottom-2 w-8 h-8 bg-indigo-600 hover:bg-indigo-700 rounded-lg flex items-center justify-center">
+            <span class="text-white">➤</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="media-drawer" class="hidden mt-3 bg-[#1a2332] rounded-lg p-4 border border-slate-700">
+        <div class="grid grid-cols-3 gap-3">
+          <button id="btn-camera-capture" class="flex flex-col items-center gap-2 p-4 bg-[#222d44] hover:bg-[#2a3548] rounded-lg">
+            <span class="text-2xl">📷</span>
+            <span class="text-xs text-slate-300">Kamera</span>
+          </button>
+          <button id="btn-gallery-upload" class="flex flex-col items-center gap-2 p-4 bg-[#222d44] hover:bg-[#2a3548] rounded-lg">
+            <span class="text-2xl">🖼️</span>
+            <span class="text-xs text-slate-300">Galeri</span>
+          </button>
+          <button id="btn-voice-record" class="flex flex-col items-center gap-2 p-4 bg-[#222d44] hover:bg-[#2a3548] rounded-lg">
+            <span class="text-2xl">🎤</span>
+            <span class="text-xs text-slate-300">Voice</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <input type="file" id="file-input-hidden" accept="image/*" multiple class="hidden">
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/imageProcessor.js"></script>
+  <script src="js/uploadQueue.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+
+</html>

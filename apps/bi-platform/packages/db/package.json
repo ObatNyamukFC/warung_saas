@@ -1,0 +1,55 @@
+{
+  "name": "@bip/db",
+  "version": "1.0.0",
+  "description": "Database layer with SQLite and Drizzle ORM for Business Intelligence Platform",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./schema": {
+      "import": "./dist/schema/index.mjs",
+      "require": "./dist/schema/index.js",
+      "types": "./dist/schema/index.d.ts"
+    },
+    "./migrations": {
+      "import": "./dist/migrations/index.mjs",
+      "require": "./dist/migrations/index.js",
+      "types": "./dist/migrations/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/schema/index.ts src/migrations/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts src/schema/index.ts src/migrations/index.ts --format cjs,esm --dts --watch",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "db:generate": "drizzle-kit generate:sqlite",
+    "db:migrate": "tsx src/migrations/migrate.ts",
+    "db:studio": "drizzle-kit studio",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@bip/shared": "workspace:*",
+    "better-sqlite3": "^9.2.2",
+    "drizzle-orm": "^0.29.1",
+    "nanoid": "^5.0.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.10.0",
+    "drizzle-kit": "^0.20.6",
+    "tsup": "^8.0.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.1.0",
+    "@vitest/ui": "^1.1.0",
+    "@vitest/coverage-v8": "^1.1.0"
+  }
+}

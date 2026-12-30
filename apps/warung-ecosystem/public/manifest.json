@@ -1,0 +1,14 @@
+{
+  "name": "Warung Ecosystem",
+  "short_name": "WarungOS",
+  "description": "Platform PWA untuk manajemen warung, market intelligence, dan logistik supply chain",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,10 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+allowBuilds:
+  better-sqlite3: true
+  es5-ext: true
+  esbuild: true
+  unrs-resolver: true
+
+# Made with Bob

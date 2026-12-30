@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "react-jsx",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "composite": true,
+    "incremental": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@core/*": ["./packages/core/src/*"],
+      "@shared/*": ["./packages/shared/src/*"],
+      "@api/*": ["./packages/api/src/*"],
+      "@db/*": ["./packages/db/src/*"],
+      "@sync/*": ["./packages/sync/src/*"],
+      "@modules/*": ["./packages/modules/src/*"],
+      "@analysis/*": ["./packages/analysis/src/*"],
+      "@intelligence/*": ["./packages/intelligence/src/*"]
+    }
+  },
+  "include": ["src/**/*", "packages/**/*", "apps/**/*"],
+  "exclude": ["node_modules", "dist", "build", ".next"]
+}
+
+// Made with Bob

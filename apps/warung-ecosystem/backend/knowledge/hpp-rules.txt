@@ -1,0 +1,108 @@
+ATURAN PERHITUNGAN HPP WARUNG KULINER INDONESIA
+
+1. RUMUS DASAR HPP
+HPP per porsi = Total biaya bahan baku / Jumlah porsi yang dihasilkan
+Margin kotor = ((Harga Jual - HPP) / Harga Jual) × 100%
+Profit per porsi = Harga Jual - HPP
+
+Contoh:
+- Biaya bahan Rp 500.000 untuk 50 porsi
+- HPP per porsi = Rp 500.000 / 50 = Rp 10.000
+- Harga jual Rp 15.000
+- Margin = ((15.000 - 10.000) / 15.000) × 100% = 33.3%
+
+2. STANDAR MARGIN WARUNG INDONESIA
+Margin minimum aman: 20%
+Margin standar warung: 25-40%
+Margin premium (lokasi strategis): 40-60%
+Margin food court/mall: 50-70%
+
+Jika margin di bawah 20%, bisnis tidak sustainable karena:
+- Biaya operasional (listrik, gas, air) belum masuk
+- Gaji karyawan belum masuk
+- Sewa tempat belum masuk
+- Tidak ada buffer untuk bahan yang rusak/expired
+
+3. KOMPONEN BIAYA YANG HARUS DIHITUNG
+Bahan baku utama:
+- Protein (daging, ayam, ikan, telur, tahu, tempe)
+- Karbohidrat (nasi, mie, kentang)
+- Sayuran (wortel, kol, sawi, tomat)
+- Bumbu dasar (bawang, cabai, jahe, lengkuas)
+
+Bahan pelengkap:
+- Minyak goreng
+- Garam, gula, penyedap
+- Kecap, saus, sambal
+- Air untuk masak
+
+Packaging:
+- Plastik/box makanan
+- Sendok/garpu plastik
+- Tissue
+- Kantong plastik
+
+Biaya energi (estimasi):
+- Gas LPG per porsi (Rp 500-1000)
+- Listrik untuk kulkas/kompor listrik (Rp 200-500)
+
+4. TITIK RAWAN KEBOCORAN MODAL
+Porsi tidak konsisten:
+- Kadang besar kadang kecil
+- Karyawan tidak pakai takaran
+- Solusi: Buat takaran standar (sendok sayur, timbangan)
+
+Bahan terbuang karena expired:
+- Beli terlalu banyak
+- Tidak ada sistem FIFO (First In First Out)
+- Solusi: Beli sesuai prediksi, cek expired setiap hari
+
+Karyawan makan tanpa dicatat:
+- Makan bahan baku langsung
+- Tidak ada aturan jelas
+- Solusi: Buat aturan makan karyawan (1x sehari, dicatat)
+
+Harga bahan naik tidak disesuaikan:
+- Harga cabai naik 50% tapi harga jual tetap
+- Margin jadi tipis tanpa sadar
+- Solusi: Review HPP setiap bulan, sesuaikan harga jual
+
+Bahan hilang/dicuri:
+- Tidak ada stock opname
+- Karyawan bawa pulang bahan
+- Solusi: Hitung stok setiap hari, bandingkan dengan penjualan
+
+5. REKOMENDASI TINDAKAN PRAKTIS
+Review HPP minimal setiap bulan:
+- Catat harga bahan baku terbaru
+- Hitung ulang HPP per menu
+- Sesuaikan harga jual jika perlu
+
+Catat semua pembelian bahan:
+- Simpan struk belanja
+- Input ke buku kas/spreadsheet
+- Bandingkan dengan bulan lalu
+
+Standarisasi porsi dengan takaran:
+- Pakai sendok sayur ukuran sama
+- Timbang protein (ayam, daging)
+- Foto porsi standar untuk referensi karyawan
+
+Hitung ulang jika harga bahan naik >10%:
+- Jangan tunggu margin habis
+- Naikkan harga jual atau kurangi porsi sedikit
+- Komunikasikan ke pelanggan dengan baik
+
+Buat sistem stock opname sederhana:
+- Hitung stok awal hari
+- Catat pembelian hari ini
+- Hitung stok akhir hari
+- Bandingkan dengan penjualan (harusnya match)
+
+BATASAN OUTPUT AI:
+- Fokus HANYA pada perhitungan HPP, margin, dan kebocoran modal
+- JANGAN bahas strategi marketing atau promosi
+- JANGAN bahas sistem kasir atau pembukuan lengkap
+- JANGAN bahas SOP karyawan atau operasional
+- Berikan angka konkret dan contoh perhitungan, bukan teori umum
+- Gunakan bahasa sederhana yang dipahami pemilik warung

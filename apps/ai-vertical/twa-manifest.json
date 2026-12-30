@@ -1,0 +1,64 @@
+{
+  "packageId": "com.rintisai.merchantos",
+  "host": "rintisai.com",
+  "name": "RintisAI",
+  "launcherName": "RintisAI",
+  "display": "standalone",
+  "themeColor": "#151b2c",
+  "navigationColor": "#151b2c",
+  "navigationColorDark": "#151b2c",
+  "navigationDividerColor": "#151b2c",
+  "navigationDividerColorDark": "#151b2c",
+  "backgroundColor": "#151b2c",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://rintisai.com/icons/icon-512x512.png",
+  "maskableIconUrl": "https://rintisai.com/icons/icon-512x512.png",
+  "monochromeIconUrl": "https://rintisai.com/icons/icon-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "rintisai-key"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Analisis HPP",
+      "short_name": "HPP",
+      "url": "/?action=hpp",
+      "icon": "https://rintisai.com/icons/icon-192x192.png"
+    },
+    {
+      "name": "Business Advisor",
+      "short_name": "Advisor",
+      "url": "/?action=advice",
+      "icon": "https://rintisai.com/icons/icon-192x192.png"
+    },
+    {
+      "name": "Generate SOP",
+      "short_name": "SOP",
+      "url": "/?action=sop",
+      "icon": "https://rintisai.com/icons/icon-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://rintisai.com/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": false
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 21,
+  "targetSdkVersion": 33
+}

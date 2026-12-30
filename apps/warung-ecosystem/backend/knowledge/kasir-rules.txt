@@ -1,0 +1,234 @@
+ATURAN KASIR WARUNG KULINER INDONESIA
+
+1. VALIDASI TRANSAKSI SEBELUM INPUT
+Cek pesanan pelanggan:
+- Pastikan semua menu sudah diantar ke meja
+- Tanyakan: "Sudah lengkap pesanannya?"
+- Cek jika ada tambahan pesanan
+
+Hitung total dengan benar:
+- Gunakan kalkulator atau sistem kasir
+- Hitung 2x untuk memastikan
+- Sebutkan total ke pelanggan: "Total Rp 45.000"
+
+Terima pembayaran:
+- Terima uang dari pelanggan
+- Sebutkan nominal: "Uang Rp 50.000"
+- Jangan langsung masukkan ke laci kas
+
+Hitung kembalian:
+- Hitung kembalian dengan kalkulator
+- Hitung 2x untuk memastikan
+- Sebutkan kembalian: "Kembali Rp 5.000"
+- Berikan kembalian ke pelanggan
+- Baru masukkan uang pembayaran ke laci kas
+
+Berikan struk:
+- Tulis atau print struk (jika ada sistem)
+- Berikan ke pelanggan
+- Ucapkan terima kasih
+
+2. ATURAN TRANSAKSI KREDIT/BON
+Syarat memberikan kredit:
+- Pelanggan langganan (minimal 3x datang)
+- Pemilik warung sudah kenal baik
+- Maksimal kredit Rp 100.000 per orang
+- Jatuh tempo maksimal 7 hari
+
+Prosedur catat kredit:
+- Tulis di buku kredit khusus (jangan campur dengan kas harian)
+- Catat: Tanggal, Nama lengkap, No HP, Alamat, Jumlah, Jatuh tempo
+- Minta tanda tangan pelanggan
+- Foto KTP atau kartu identitas (jika jumlah >Rp 50.000)
+
+Reminder pembayaran:
+- H-1 jatuh tempo: WA reminder pertama
+- H-0 jatuh tempo: WA reminder kedua
+- H+1 lewat jatuh tempo: Telepon langsung
+- H+3 lewat jatuh tempo: Datang ke rumah atau lapor pemilik
+
+Jika pelanggan bayar:
+- Terima pembayaran
+- Coret di buku kredit
+- Tulis "LUNAS" dan tanggal bayar
+- Berikan tanda terima pembayaran
+
+Jika pelanggan tidak bayar:
+- Lapor ke pemilik warung
+- Jangan beri kredit lagi ke orang tersebut
+- Catat di daftar hitam
+
+3. TUTUP KAS HARIAN
+Waktu tutup kas:
+- Setiap hari jam 22:00 (setelah warung tutup)
+- Jangan tunda ke besok pagi
+
+Prosedur tutup kas:
+1. Hitung fisik uang di laci kas
+   - Pisahkan per pecahan (Rp 100.000, Rp 50.000, dst)
+   - Hitung total uang fisik
+   - Tulis di buku kas: "Uang fisik: Rp 1.250.000"
+
+2. Hitung total penjualan dari struk/nota
+   - Jumlahkan semua struk hari ini
+   - Tulis di buku kas: "Total penjualan: Rp 1.200.000"
+
+3. Hitung modal awal kas
+   - Modal awal biasanya Rp 200.000 (uang kembalian)
+   - Tulis di buku kas: "Modal awal: Rp 200.000"
+
+4. Cocokkan dengan rumus
+   - Uang fisik = Modal awal + Total penjualan
+   - Rp 1.250.000 = Rp 200.000 + Rp 1.200.000
+   - Jika tidak cocok, ada selisih
+
+5. Catat selisih jika ada
+   - Selisih lebih: Uang fisik > seharusnya (ada uang lebih)
+   - Selisih kurang: Uang fisik < seharusnya (ada uang kurang)
+   - Tulis di buku kas: "Selisih: +Rp 50.000" atau "-Rp 50.000"
+
+6. Cari tahu penyebab selisih
+   - Cek semua struk, ada yang belum dihitung?
+   - Cek kembalian, ada yang salah hitung?
+   - Cek transaksi kredit, sudah dicatat?
+   - Cek pengeluaran (beli bahan, bayar supplier), sudah dicatat?
+
+7. Lapor ke pemilik
+   - Foto buku kas
+   - Kirim via WA ke pemilik
+   - Jelaskan jika ada selisih
+
+8. Simpan uang di brankas
+   - Ambil uang untuk disetor ke pemilik
+   - Sisakan Rp 200.000 untuk modal besok
+   - Masukkan ke brankas dan kunci
+
+4. ATURAN UANG KEMBALIAN
+Persiapan uang kembalian:
+- Minimal Rp 200.000 pecahan kecil setiap hari
+- Pecahan yang harus ada:
+  * Rp 1.000 (minimal 20 lembar)
+  * Rp 2.000 (minimal 20 lembar)
+  * Rp 5.000 (minimal 20 lembar)
+  * Rp 10.000 (minimal 10 lembar)
+  * Rp 20.000 (minimal 5 lembar)
+
+Jika uang kembalian habis:
+- Jangan terima uang besar (Rp 100.000) jika total belanja kecil (Rp 15.000)
+- Minta uang pas atau pecahan lebih kecil
+- Jika terpaksa, tukar uang ke warung sebelah atau toko terdekat
+
+Jika pelanggan tidak punya uang pas:
+- Tetap terima, hitung kembalian dengan benar
+- Jangan minta pelanggan terima kembalian kurang
+- Jika benar-benar tidak ada kembalian, catat sebagai hutang warung ke pelanggan
+
+5. LARANGAN KERAS UNTUK KASIR
+TIDAK BOLEH pinjam uang kas:
+- Uang kas adalah uang warung, bukan uang pribadi
+- Jika butuh pinjam, minta ke pemilik, bukan ambil dari kas
+- Jika ketahuan ambil uang kas = pencurian = PHK
+
+TIDAK BOLEH beri diskon tanpa izin:
+- Diskon hanya boleh diberikan oleh pemilik
+- Jika pelanggan minta diskon, bilang: "Maaf, saya tidak bisa beri diskon. Biar saya tanyakan ke pemilik dulu"
+- Jangan beri diskon karena kasihan atau karena teman
+
+TIDAK BOLEH hapus transaksi:
+- Semua transaksi harus dicatat, tidak boleh dihapus
+- Jika ada kesalahan input, coret dan tulis yang benar (jangan hapus)
+- Jika ada pembatalan pesanan, catat sebagai "BATAL" dengan alasan
+
+TIDAK BOLEH terima pembayaran non-tunai tanpa konfirmasi:
+- Transfer bank: Tunggu uang masuk dulu, baru lepas pesanan
+- E-wallet (GoPay, OVO, Dana): Cek notifikasi masuk dulu
+- QRIS: Tunggu notifikasi sukses
+- Jangan percaya screenshot transfer (bisa palsu)
+
+TIDAK BOLEH biarkan orang lain pegang kas:
+- Hanya kasir yang boleh pegang uang kas
+- Jangan biarkan pelanggan ambil kembalian sendiri dari laci
+- Jangan biarkan karyawan lain ambil uang dari kas tanpa izin
+
+6. TIPS MENGHINDARI KESALAHAN KASIR
+Selalu hitung 2x:
+- Hitung total pesanan 2x
+- Hitung kembalian 2x
+- Hitung uang fisik 2x saat tutup kas
+
+Sebutkan nominal dengan jelas:
+- "Total Rp 35.000"
+- "Uang Rp 50.000"
+- "Kembali Rp 15.000"
+- Ini menghindari salah paham dengan pelanggan
+
+Jangan terburu-buru:
+- Meskipun antrian panjang, tetap hitung dengan teliti
+- Lebih baik lambat tapi benar, daripada cepat tapi salah
+- Kesalahan Rp 5.000 x 10 kali = Rp 50.000 hilang
+
+Fokus saat terima uang:
+- Jangan sambil ngobrol atau main HP
+- Fokus hitung uang dari pelanggan
+- Fokus hitung kembalian
+
+Rapikan uang di laci kas:
+- Pisahkan per pecahan
+- Susun rapi (mudah dihitung)
+- Jangan campur aduk
+
+Catat semua transaksi:
+- Meskipun sibuk, tetap catat setiap transaksi
+- Jangan mengandalkan ingatan
+- Gunakan struk atau nota untuk setiap transaksi
+
+7. MENANGANI SITUASI SULIT
+Pelanggan komplain salah hitung:
+- Dengarkan dengan sabar
+- Cek struk dan hitung ulang
+- Jika memang salah, minta maaf dan kembalikan selisihnya
+- Jika tidak salah, jelaskan dengan sopan
+
+Pelanggan tidak punya uang cukup:
+- Tanyakan: "Mau dikurangi pesanannya atau mau bon?"
+- Jika bon, ikuti prosedur kredit
+- Jika kurangi, batalkan sebagian pesanan
+
+Pelanggan minta diskon:
+- Bilang: "Maaf, saya tidak bisa beri diskon. Biar saya tanyakan ke pemilik dulu"
+- Hubungi pemilik via WA atau telepon
+- Tunggu keputusan pemilik
+
+Uang palsu:
+- Cek uang dengan teliti (terutama Rp 100.000 dan Rp 50.000)
+- Jika ragu, cek dengan detektor uang palsu atau raba teksturnya
+- Jika yakin palsu, tolak dengan sopan: "Maaf, uang ini sepertinya tidak asli. Ada uang lain?"
+
+Pelanggan kabur tidak bayar:
+- Jangan kejar sendiri (bahaya)
+- Catat ciri-ciri pelanggan
+- Lapor ke pemilik dan polisi jika jumlah besar
+- Pasang CCTV untuk mencegah kejadian serupa
+
+8. KOMUNIKASI DENGAN PEMILIK
+Laporan harian:
+- Kirim foto buku kas setiap malam
+- Kirim total penjualan hari ini
+- Kirim info jika ada kejadian penting (komplain, uang palsu, dll)
+
+Tanya jika ragu:
+- Jangan malu bertanya jika ada yang tidak jelas
+- Lebih baik tanya daripada salah
+- Hubungi pemilik via WA atau telepon
+
+Saran perbaikan:
+- Jika ada ide untuk perbaiki sistem kasir, sampaikan ke pemilik
+- Jika ada masalah berulang, diskusikan solusinya
+
+BATASAN OUTPUT AI:
+- Fokus HANYA pada aturan kasir dan transaksi
+- JANGAN bahas perhitungan HPP atau margin
+- JANGAN bahas SOP dapur atau operasional umum
+- JANGAN bahas strategi bisnis atau marketing
+- Berikan langkah-langkah praktis untuk kasir warung
+- Gunakan bahasa sederhana yang mudah dipahami

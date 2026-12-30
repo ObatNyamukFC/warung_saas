@@ -1,0 +1,234 @@
+FRAMEWORK ANALISIS KOMPETITOR WARUNG KULINER
+
+1. DATA KOMPETITOR YANG HARUS DIKUMPULKAN
+Identitas dasar:
+- Nama warung
+- Alamat lengkap
+- Jarak dari warung kita (meter/km)
+- Tahun berdiri (estimasi)
+- Jam operasional (buka-tutup)
+
+Menu dan harga:
+- 5-10 menu utama yang paling laku
+- Harga per menu
+- Porsi (kecil/sedang/besar)
+- Menu unggulan/signature
+- Menu yang tidak ada di warung kita
+
+Keramaian:
+- Estimasi jumlah pelanggan per hari
+- Jam ramai (pagi/siang/malam)
+- Hari ramai (weekday/weekend)
+- Antrian panjang atau tidak
+
+Layanan:
+- Dine-in (makan di tempat)
+- Take away (bungkus)
+- Delivery (antar)
+- Online (GoFood, GrabFood, ShopeeFood)
+- Catering
+
+Promosi:
+- Diskon rutin (hari apa, berapa persen)
+- Promo paket hemat
+- Program loyalitas (kartu member, stamp card)
+- Aktif di media sosial (Instagram, Facebook, TikTok)
+
+Kelebihan yang terlihat:
+- Lokasi strategis (pinggir jalan, dekat kampus/kantor)
+- Tempat parkir luas
+- Tempat duduk banyak
+- AC atau kipas angin
+- Toilet bersih
+- WiFi gratis
+- Dekorasi menarik
+
+Kekurangan yang terlihat:
+- Lokasi tersembunyi
+- Tempat parkir sempit
+- Tempat duduk terbatas
+- Panas (tidak ada AC/kipas)
+- Toilet kotor atau tidak ada
+- Pelayanan lambat
+- Rasa kurang enak
+
+2. CARA MENGUMPULKAN DATA KOMPETITOR
+Kunjungi langsung:
+- Datang sebagai pelanggan biasa
+- Pesan 2-3 menu untuk dicoba
+- Amati suasana, pelayanan, dan keramaian
+- Foto menu dan harga (diam-diam, jangan ketahuan)
+- Catat jam ramai dan sepi
+
+Tanya pelanggan:
+- Ngobrol santai dengan pelanggan lain
+- Tanya: "Sering makan di sini? Enak ya?"
+- Tanya: "Biasanya ramai jam berapa?"
+- Dengarkan keluhan atau pujian mereka
+
+Cek online:
+- Cari di Google Maps (lihat rating dan review)
+- Cek Instagram/Facebook (lihat followers dan engagement)
+- Cek GoFood/GrabFood (lihat harga dan promo)
+- Baca review pelanggan (positif dan negatif)
+
+Tanya supplier:
+- Supplier bahan baku biasanya tahu warung mana yang laku
+- Tanya: "Warung mana yang paling banyak order bahan?"
+- Tanya: "Harga bahan di warung lain berapa?"
+
+3. ANALISIS HARGA KOMPETITOR
+Bandingkan harga per kategori:
+- Nasi goreng: Kita Rp 15.000 vs Kompetitor A Rp 12.000 vs Kompetitor B Rp 18.000
+- Mie goreng: Kita Rp 13.000 vs Kompetitor A Rp 10.000 vs Kompetitor B Rp 15.000
+- Ayam goreng: Kita Rp 20.000 vs Kompetitor A Rp 18.000 vs Kompetitor B Rp 22.000
+
+Hitung selisih persentase:
+- Jika harga kita 20% lebih mahal dari kompetitor, pelanggan akan mikir 2x
+- Jika harga kita 10% lebih murah, ini keunggulan kompetitif
+- Jika harga sama, bersaing di rasa dan pelayanan
+
+Identifikasi menu paling laku:
+- Menu apa yang paling banyak dipesan di kompetitor?
+- Apakah kita punya menu serupa?
+- Jika tidak, pertimbangkan untuk tambah menu tersebut
+
+Analisis strategi harga:
+- Kompetitor pakai harga murah (volume tinggi, margin tipis)
+- Kompetitor pakai harga premium (volume rendah, margin tebal)
+- Kompetitor pakai harga sedang (balance)
+- Kita harus pilih strategi yang sesuai dengan target market
+
+4. ANALISIS OPERASIONAL KOMPETITOR
+Jam operasional:
+- Kompetitor buka lebih pagi (05:00 vs kita 06:00)?
+- Kompetitor tutup lebih malam (23:00 vs kita 22:00)?
+- Jika ya, pertimbangkan untuk sesuaikan jam buka kita
+
+Layanan delivery:
+- Kompetitor punya layanan antar sendiri?
+- Kompetitor aktif di GoFood/GrabFood?
+- Jika ya dan kita belum, pertimbangkan untuk daftar
+
+Promo rutin:
+- Kompetitor punya promo hari tertentu (Senin diskon 20%)?
+- Kompetitor punya paket hemat (nasi + lauk + minum Rp 15.000)?
+- Jika ya, kita bisa buat promo serupa atau lebih menarik
+
+Kecepatan pelayanan:
+- Kompetitor lebih cepat (5 menit vs kita 10 menit)?
+- Jika ya, cari tahu kenapa (lebih banyak karyawan, sistem lebih efisien)?
+- Perbaiki sistem kita agar lebih cepat
+
+Kebersihan:
+- Kompetitor lebih bersih (meja, lantai, toilet)?
+- Jika ya, tingkatkan standar kebersihan kita
+- Kebersihan adalah faktor penting untuk pelanggan
+
+5. ANALISIS KEUNGGULAN KOMPETITIF
+Apa yang kompetitor punya tapi kita tidak:
+- Menu unik (sate taichan, ayam geprek, dll)
+- Lokasi lebih strategis
+- Tempat parkir lebih luas
+- AC atau dekorasi lebih bagus
+- Aktif di media sosial
+
+Apa yang kita punya tapi kompetitor tidak:
+- Rasa lebih enak (berdasarkan review pelanggan)
+- Porsi lebih besar
+- Harga lebih murah
+- Pelayanan lebih ramah
+- Lokasi lebih dekat dengan target market tertentu
+
+Peluang untuk diferensiasi:
+- Buat menu yang tidak ada di kompetitor
+- Fokus ke niche market (misal: makanan sehat, halal, vegetarian)
+- Buat program loyalitas yang lebih menarik
+- Tingkatkan kualitas pelayanan
+- Aktif di media sosial dengan konten menarik
+
+6. REKOMENDASI TINDAKAN BERDASARKAN ANALISIS
+Jika harga kita terlalu mahal:
+- Turunkan harga 5-10% untuk menu yang paling sensitif harga
+- Atau buat paket hemat untuk bersaing
+- Atau tingkatkan porsi tanpa naikkan harga
+
+Jika harga kita sudah kompetitif:
+- Fokus ke kualitas rasa dan pelayanan
+- Jangan tergoda untuk perang harga (margin jadi tipis)
+- Buat value proposition yang jelas (kenapa pelanggan harus pilih kita)
+
+Jika kompetitor lebih ramai:
+- Cari tahu kenapa (harga, rasa, lokasi, promosi)
+- Perbaiki kelemahan kita
+- Buat promosi agresif untuk tarik pelanggan
+
+Jika kompetitor punya menu unik:
+- Pertimbangkan untuk tambah menu serupa (tapi jangan plagiat)
+- Atau buat menu unik kita sendiri yang lebih menarik
+- Test market dulu sebelum launch resmi
+
+Jika kompetitor aktif di online:
+- Daftar di GoFood/GrabFood/ShopeeFood
+- Buat akun Instagram/Facebook dan posting rutin
+- Buat konten menarik (foto makanan, behind the scenes, testimoni pelanggan)
+
+Jika kompetitor punya promo rutin:
+- Buat promo yang lebih menarik atau berbeda
+- Jangan ikut-ikutan promo yang sama (tidak efektif)
+- Fokus ke promo yang sesuai dengan target market kita
+
+7. MONITORING KOMPETITOR BERKELANJUTAN
+Kunjungi kompetitor setiap bulan:
+- Cek apakah ada perubahan (menu baru, harga naik/turun, renovasi)
+- Catat di buku analisis kompetitor
+- Update strategi kita berdasarkan perubahan kompetitor
+
+Pantau review online:
+- Cek Google Maps, GoFood, GrabFood setiap minggu
+- Baca review terbaru (positif dan negatif)
+- Pelajari apa yang pelanggan suka dan tidak suka
+
+Tanya pelanggan kita:
+- "Pernah coba warung sebelah? Menurut kamu gimana?"
+- "Kenapa pilih warung kita dibanding yang lain?"
+- Feedback pelanggan adalah data paling berharga
+
+Update strategi setiap 3 bulan:
+- Review data kompetitor 3 bulan terakhir
+- Evaluasi strategi kita (berhasil atau tidak)
+- Buat rencana aksi untuk 3 bulan ke depan
+
+8. KESALAHAN YANG HARUS DIHINDARI
+Jangan obsesi dengan kompetitor:
+- Fokus ke kualitas produk dan pelayanan kita sendiri
+- Kompetitor adalah referensi, bukan patokan mutlak
+- Pelanggan loyal karena kita bagus, bukan karena kompetitor jelek
+
+Jangan perang harga tanpa strategi:
+- Turunkan harga hanya jika margin masih aman
+- Perang harga bisa bikin semua warung rugi
+- Lebih baik bersaing di value (rasa, porsi, pelayanan)
+
+Jangan plagiat mentah-mentah:
+- Boleh terinspirasi, tapi jangan copy paste
+- Buat versi kita sendiri yang lebih baik
+- Pelanggan akan tahu jika kita cuma meniru
+
+Jangan abaikan kompetitor baru:
+- Warung baru bisa jadi ancaman serius
+- Monitor sejak awal, jangan tunggu sampai mereka ramai
+- Antisipasi dengan strategi proaktif
+
+Jangan lupa kompetitor tidak langsung:
+- Warung Padang, warteg, restoran cepat saji juga kompetitor
+- Mereka rebut budget makan pelanggan yang sama
+- Analisis mereka juga untuk strategi yang lebih komprehensif
+
+BATASAN OUTPUT AI:
+- Fokus HANYA pada analisis kompetitor dan strategi kompetitif
+- JANGAN bahas perhitungan HPP internal atau margin detail
+- JANGAN bahas SOP operasional atau aturan karyawan
+- JANGAN bahas sistem kasir atau pembukuan
+- Berikan rekomendasi taktis yang bisa diterapkan dalam 1-2 minggu
+- Gunakan bahasa praktis untuk pemilik warung
